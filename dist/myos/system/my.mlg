@@ -1,0 +1,5 @@
+import MLG
+print() { "hello"};
+retrun 0;
+end function()
+save
